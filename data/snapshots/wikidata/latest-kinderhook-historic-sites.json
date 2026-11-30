@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-04-24T19:40:20.806Z",
+  "fetchedAt": "2026-11-30T17:05:02.655Z",
   "fetcher": "tools/fetch-historical.mjs",
   "source": "query.wikidata.org/sparql",
   "bbox": "SW(-73.75, 42.35) → NE(-73.62, 42.43)",
@@ -36,6 +36,16 @@
       "wikipedia": null
     },
     {
+      "qid": "Q8000428",
+      "name": "Wild's Mill Complex",
+      "description": "historic buildings in Valatie, New York, United States",
+      "instance": "historic district",
+      "coord": "Point(-73.681111 42.413056)",
+      "inception": null,
+      "nrhp": "82003353",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wild%27s_Mill_Complex"
+    },
+    {
       "qid": "Q7307504",
       "name": "Reformed Dutch Church of Kinderhook",
       "description": "church building in United States of America",
@@ -64,6 +74,16 @@
       "inception": null,
       "nrhp": "79001574",
       "wikipedia": "https://en.wikipedia.org/wiki/First_Presbyterian_Church_(Valatie,_New_York)"
+    },
+    {
+      "qid": "Q6776802",
+      "name": "Martin Van Buren National Historic Site",
+      "description": "national Historic Site of the United States",
+      "instance": "National Historic Site",
+      "coord": "Point(-73.704206 42.369706)",
+      "inception": null,
+      "nrhp": "12000406",
+      "wikipedia": "https://en.wikipedia.org/wiki/Martin_Van_Buren_National_Historic_Site"
     },
     {
       "qid": "Q6969418",
@@ -156,16 +176,6 @@
       "wikipedia": null
     },
     {
-      "qid": "Q6776802",
-      "name": "Martin Van Buren National Historic Site",
-      "description": "national Historic Site of the United States",
-      "instance": "National Historic Site",
-      "coord": "Point(-73.704206 42.369706)",
-      "inception": null,
-      "nrhp": "66000510",
-      "wikipedia": "https://en.wikipedia.org/wiki/Martin_Van_Buren_National_Historic_Site"
-    },
-    {
       "qid": "Q117497965",
       "name": "Woodlawn Cemetery",
       "description": "cemetery in Columbia County, New York, United States",
@@ -184,16 +194,6 @@
       "inception": null,
       "nrhp": null,
       "wikipedia": null
-    },
-    {
-      "qid": "Q8000428",
-      "name": "Wild's Mill Complex",
-      "description": "historic buildings in Valatie, New York, United States",
-      "instance": "historic district",
-      "coord": "Point(-73.681111 42.413056)",
-      "inception": null,
-      "nrhp": "82003353",
-      "wikipedia": "https://en.wikipedia.org/wiki/Wild%27s_Mill_Complex"
     }
   ]
 }
