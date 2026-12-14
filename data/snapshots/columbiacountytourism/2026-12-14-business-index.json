@@ -1,0 +1,23 @@
+{
+  "source": "https://columbiacountytourism.org/business-sitemap.xml",
+  "fetchedAt": "2026-12-14T21:52:10.424Z",
+  "fetcher": "tools/fetch-cct-business-index.mjs",
+  "attribution": "Columbia County Tourism — public Yoast sitemap. Index only; detail pages not fetched.",
+  "totalBusinessUrls": 627,
+  "kinderhookBySlugCount": 3,
+  "kinderhookBySlug": [
+    {
+      "slug": "kinderhook-farm",
+      "url": "https://columbiacountytourism.org/business/kinderhook-farm/"
+    },
+    {
+      "slug": "kinderhook-farmers-market",
+      "url": "https://columbiacountytourism.org/business/kinderhook-farmers-market/"
+    },
+    {
+      "slug": "old-kinderhook-auction-company",
+      "url": "https://columbiacountytourism.org/business/old-kinderhook-auction-company/"
+    }
+  ],
+  "note": "Slug-only match. Many Kinderhook businesses have slugs that do not contain the town name (the-aviary, old-dutch-inn, isola-wine-tapas). Full enumeration would require fetching each of the 627 detail pages — held as an open posture decision."
+}

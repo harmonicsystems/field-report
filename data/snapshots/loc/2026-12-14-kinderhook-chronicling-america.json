@@ -1,0 +1,371 @@
+{
+  "fetchedAt": "2026-12-14T22:24:56.635Z",
+  "fetcher": "tools/fetch-historical.mjs",
+  "source": "www.loc.gov/collections/chronicling-america/",
+  "total": 7342,
+  "sampled": 50,
+  "byDecade": {
+    "1900s": 3,
+    "1890s": 17,
+    "1840s": 3,
+    "1870s": 3,
+    "1790s": 14,
+    "1910s": 3,
+    "1920s": 2,
+    "1850s": 1,
+    "1800s": 3,
+    "1880s": 1
+  },
+  "items": [
+    {
+      "date": "1909-06-02",
+      "title": "Image 9 of Grant County herald (Lancaster, Wis.), June 2, 1909",
+      "url": "http://www.loc.gov/resource/sn85033133/1909-06-02/ed-1/?sp=9",
+      "place": "united states",
+      "description": "OXFORDS for everybody A i Xjp 1 Bow B 7 ff Mens Oxfords at Ladies Oxfords at Misses Oxfords at Childrens Oxfords at These Goods Come in Black Ox Blood and Tam Sweeping the Field XTT The almost universal Sweep of the W Field by the IMPROVED DE LAVAL CREAM SEPARATORS in 1908 is bei"
+    },
+    {
+      "date": "1894-08-10",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), August 10, 1894",
+      "url": "http://www.loc.gov/resource/sn86069313/1894-08-10/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "mgmfr pi mM v jj k i aw ft VP RiV t M ffv Skl ti Jr t v v y ft fie Ji V VY Vvvif 1 s n w eoot Dont set EiColted DOntsuJTer jcrom Heart Warm Weather guggeslions Under a Straw Hat Under a Sun Umbrella In a Nobby Negligee Shirt In a Stylish Rolled Collar In a Neat Light Necktie You "
+    },
+    {
+      "date": "1892-05-20",
+      "title": "Image 2 of The Hartford republican (Hartford, Ky.), May 20, 1892",
+      "url": "http://www.loc.gov/resource/sn86069313/1892-05-20/ed-1/?sp=2",
+      "place": "kentucky",
+      "description": "Hartford Republican rUBUMED EVERY FHUIAY MORKINO Kn FRIDAY MAY 20 1892 Tub General Assembly of the Cumberland Preabyteriitn Church id iu session at Memphis If Protection is each 11 curse to labor why are foreigners continually leaving the old countries and coming tomakethoir home"
+    },
+    {
+      "date": "1840-10-06",
+      "title": "Image 2 of Daily Cincinnati Republican (Cincinnati [Ohio]), October 6, 1840",
+      "url": "http://www.loc.gov/resource/sn85025798/1840-10-06/ed-1/?sp=2",
+      "place": "united states",
+      "description": "DAILY REPUBLICAN TmWihlv Fin M cm laa If paM whMa lh ilf mi paWI till ilt Om CMU if pail iaad ha niaaai u rtt m AtVlMI CHARLB8 S TODDEDITOR fvMjQgyi gour ilatinrrs t ram EMm DpUal iWfpaamlayM _ur Parma THraa dull Ttoaa doitam and fidv m r Two dliars and MtokriLwa will frThswado e"
+    },
+    {
+      "date": "1840-10-21",
+      "title": "Image 2 of The Louisville daily journal (Louisville, Ky.), October 21, 1840",
+      "url": "http://www.loc.gov/resource/sn84027471/1840-10-21/ed-1/?sp=2",
+      "place": "louisville",
+      "description": "n J 1 k r H V v jl 1 V T rj Hlrt 1 r7T v 1 n T J T s V VJ Atfv v Vf NV V V v V V 7 r f v v I V UM vi J I F Kfl v f t TlIK lHJISVlIJL JUlTKAAI rsiHTKO ill riauiaiD Doily 0 Hnijf i ia mlramor 06 l A ml lb jmt HiuUjf 3 i adraoee jf PRENTICE WEISSIXGER HOIHI Of Vila AID nm 8TRKKTS Lo"
+    },
+    {
+      "date": "1909-08-20",
+      "title": "Image 8 of Middlebury register (Middlebury, Vt.), August 20, 1909",
+      "url": "http://www.loc.gov/resource/sn93063557/1909-08-20/ed-1/?sp=8",
+      "place": "middlebury",
+      "description": "8 THE MIDDLEBURY REGISTER AUGUST 20 1909 Farm A11 lic CARRIAGES X7r CVrWl Q tnc Bal3COck Cortland etc and Farm Wagons cD U I have the largest and most complete Une ol evctythina that is good in all lines of Wagons Trucks Buggies Surreys etc in the country and 1 CAN NAVJB YOII MON"
+    },
+    {
+      "date": "1893-08-04",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), August 4, 1893",
+      "url": "http://www.loc.gov/resource/sn86069313/1893-08-04/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "i ft r I J IN t IJ r i V K t ft TO i 7 4 itir m v I mmutHfvuniumo Heres Luck Good Friends If times arc tight and you arc blue come down to Fair Bros Cos and they will help you through YOU CANT FIND IT EVERY DAY So when it is handed you dont lail to grab it And in the grabbing be "
+    },
+    {
+      "date": "1892-11-25",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), November 25, 1892",
+      "url": "http://www.loc.gov/resource/sn86069313/1892-11-25/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "y v f J v SEMBMSI FAIR BROS ft G0B The Great MAJORITY Of people feel happiest when they have satisfied themselves that they are buying goods at the very best rates GUVIHW OUB CO U AIT 7 In this they observe the common instinct of prudence and thrift The manifestation of these lau"
+    },
+    {
+      "date": "1893-10-06",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), October 6, 1893",
+      "url": "http://www.loc.gov/resource/sn86069313/1893-10-06/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "IvKK 5XV y 1 l fi V foW f A v F feV A 4t tr I H UW r r N 7 W fsr 5E CJtP tt J WAvt 7 li wf irr ri tvA V v Fall Clothing v A The condition of the market makes it possible for lis to say A FALL IN CLOTHING You can get just what you need at just about your own price THERE NEAER WAS "
+    },
+    {
+      "date": "1878-08-15",
+      "title": "Image 4 of The Kenosha telegraph (Kenosha, Wis.), August 15, 1878",
+      "url": "http://www.loc.gov/resource/sn85033123/1878-08-15/ed-1/?sp=4",
+      "place": "united states",
+      "description": "TH IENHIU TELEGRAPH KENOSHA WIS AUG 15 IS7S For CongressFirst District HON CHARLES G WILLIAMS Of Janesville EXCURSION TO TWIN LAKES Ed vird Bains employes and others made an excursion to Twin Lakes last Sunday They took the Kenosha Ac commodation with six passenger cars chartered"
+    },
+    {
+      "date": "1797-06-17",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), June 17, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-06-17/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "Proposals lor carrying M A I L S of the a t United States on the foiU wing Pojl Roads will be received at the General PojlOjjice in Philadelphia until the sJl day of July next induftvL J MA IKE an I Frcta Brewers or Scoodie by Maciiias Chan 1 fliers rivet and Columbia to Nariauag"
+    },
+    {
+      "date": "1878-04-06",
+      "title": "Image 1 of Washington standard (Olympia, Wash. Territory), April 6, 1878",
+      "url": "http://www.loc.gov/resource/sn84022770/1878-04-06/ed-1/?sp=1",
+      "place": "olympia",
+      "description": "OL inn so vHMS VtLXJCB VSIMY r MMMMk 9 111 l S 08888 l A m 4 y H rurjH liltrvkr Hmi rJ Vf vli W hrrvmitr 4rvM M tut nk Ui or RU KUOTU Puun TLT lincinuati Ywvr UUIIU tli ongin of the rixmUi in politic It mi not no late i period m Ih4 the venr of the log cabin bard aider and coon s"
+    },
+    {
+      "date": "1910-03-31",
+      "title": "Image 1 of Monroe City Democrat (Monroe City, Mo.), March 31, 1910",
+      "url": "http://www.loc.gov/resource/sn90061309/1910-03-31/ed-1/?sp=1",
+      "place": "missouri",
+      "description": "MON ROE CITY DE VOLUME S3 nONROB CITY MISSOURI nARCH 3i 1910 NUMBER 1 Let us all strive to make this the best year in the history of Monroe MOCKAT i A WOMANS LEAGUE Chapter House a Great Satisfaction Not a Charity Enterprise A Bit Thing for Monroe City j We now have 1 fullpaid me"
+    },
+    {
+      "date": "1797-06-06",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), June 6, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-06-06/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "Proposals for carrying MA IL Sos the United States oi the following Poji Roads will be revived at the General PojlOffce in Philadelphia until the 31Jl day of July next inclufxve MAIKE 1 From Bcvfr or S oodic by JVKicliias Chan alert riwr and Columbia to NariaguiguoHie a wV Leav B"
+    },
+    {
+      "date": "1797-06-28",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), June 28, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-06-28/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "jjf Proposals For carrying MA IL Sos the United States on the following Pofi Roads will be received at the General PojlOffice in Philadelphia until the 3 JI day of July next inclusive MAINE 1 Frcm Brewers or Scoodie by MachiaS Chan dlers rvsr and Columbia to Narraguagus once a We"
+    },
+    {
+      "date": "1893-02-17",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), February 17, 1893",
+      "url": "http://www.loc.gov/resource/sn86069313/1893-02-17/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "5 4 i pf5 Washingtons Birthday AVill be appropriately observed in Ilnrtford tliis year by Fair Bros Co tlie recognizers of merit PATRON SAINT TRUTHTELLERS Will Gaze Benignantly upon the lMainly Marked Goods and Will itoclare He Never Saw Such Bargains In Woolens In Dress Suits In"
+    },
+    {
+      "date": "1797-06-14",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), June 14, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-06-14/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "Proposals For Carrying M A I L S ofthe United States on the following Pojl Roads will be received at the General PojlOffice in Philadelphia until the 31Jl day of July next inclusive MAINE 1 From Brewers or Scoodie by Machias Chan dlers river and Columbia to Ntrraguagusomc a week "
+    },
+    {
+      "date": "1920-06-13",
+      "title": "Image 77 of The Sun and the New York herald (New York [N.Y.]), June 13, 1920, (Section 7 Sunday Magazine)",
+      "url": "http://www.loc.gov/resource/sn83030273/1920-06-13/ed-1/?sp=77",
+      "place": "united states",
+      "description": "SUNDAY MAGAZINE Mini a SECTION SEVEN EIGHT PAGES AND THE NEW YORK HERALD SUNDAY JUNE 13 1920 Democracys Ups and Downs By Martin K Glynn Bitter Battles in Conventions the First Dark Horse and the First Stampede Mark History df the Party Notable Also for Its Romantic Side ANDREW JA"
+    },
+    {
+      "date": "1915-06-24",
+      "title": "Image 5 of Springfield weekly Republican (Springfield, Mass.), June 24, 1915",
+      "url": "http://www.loc.gov/resource/sn83020847/1915-06-24/ed-1/?sp=5",
+      "place": "united states",
+      "description": "BOOKS AND AUTHORS JUNE When springtime turns to summerblissful June And bin and brook and breeze sing all in tune When busy bee sips boney mid the clover And butterfly flits like some restless rover When silver moon once more shines softly white And Sol becomes each day more warm"
+    },
+    {
+      "date": "1913-03-09",
+      "title": "Image 73 of The sun (New York [N.Y.]), March 9, 1913, (SIXTH SECTION CHILDREN'S SECTION)",
+      "url": "http://www.loc.gov/resource/sn83030272/1913-03-09/ed-1/?sp=73",
+      "place": "united states",
+      "description": "8 EDUCATIONAL ENTERTAINING No 1 A town in Ohio No 2 A largo city No 3 The two divisions give two of i greater products No 4 Hon are the name if two rvir in Ohio The two topmot olijccts make nc word the figure section makes tie other No 5 Another town in the State SOLUTIONS OF NEW"
+    },
+    {
+      "date": "1797-06-24",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), June 24, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-06-24/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "Proposals For carrying MA IL Sos the United States on the follo wing Pojl Roads will be received at the General PojlOffice in Philadelphia until the 31ft day of july r next inclusive MAINE t From Brewer or Scoodie by Machias Chan dlers river and Columbia to Narraguagusonce a week"
+    },
+    {
+      "date": "1797-06-21",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), June 21, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-06-21/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "Propofais for carrying MA IL S cftbe United States on the following Pojl Roads vill be received at the General PojlOffice in Philadelphia until the 3 jl day qf July next incluftvc MAINE 1 Fiom Brewers or Scoodie by Maehias Chan dler river and Columbia to Narraguagusoace a week Le"
+    },
+    {
+      "date": "1892-09-16",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), September 16, 1892",
+      "url": "http://www.loc.gov/resource/sn86069313/1892-09-16/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "Y r irj p HC FAIR BROS CO They Are Here Not drives by moonlight for there is no moonshine about this but drives on special lines of NEW FALL GOODS That have been selected with care to the wants of the people of Unrtford And NOW COMES OUR DISPLAY It is an event in the commercial a"
+    },
+    {
+      "date": "1892-07-22",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), July 22, 1892",
+      "url": "http://www.loc.gov/resource/sn86069313/1892-07-22/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "i FAIR BROS CO A SUMMER STOCK To unload at COST We do not say this merely to ge you in our house but aetualy have marked all our Summer Goods at exactly their COST in order to make room for our Large Fall Purchase By having the largest line of Spring Fabrics carried in Hartford t"
+    },
+    {
+      "date": "1797-07-15",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), July 15, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-07-15/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "PropoTaiS j fir carrying M A L S of the 2t l United States on the following Pojl Roads will be received bi at the General PoJlOJfice in 6 Philadelphia until the yjl rfav of July next iiclujive i arr MAINE day t From Brewers or Scoodi by Macfcks Chan T filers river and Columbia to"
+    },
+    {
+      "date": "1855-11-03",
+      "title": "Image 1 of Santa Fe weekly gazette (Santa Fe, N.M.), November 3, 1855",
+      "url": "http://www.loc.gov/resource/sn88071075/1855-11-03/ed-1/?sp=1",
+      "place": "santa fe county",
+      "description": "VOLUME V SANTA FE NEW MEXICO NOVEMBER 3 1855 NUMBER 4 TERMS WEEKLY 2 50 a year payable invariably in advance j single copies 12 12 cents Advertise ments 1 00 per square of ten liies for the first piernón and ftlcts for every subsequent insertion KEARNEY AD BERNARD General outfitt"
+    },
+    {
+      "date": "1795-08-17",
+      "title": "Image 4 of Gazette of the United States (Philadelphia [Pa.]), August 17, 1795",
+      "url": "http://www.loc.gov/resource/sn84026273/1795-08-17/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "Mails of the United States JiKonSAis fir earrytvrthc yiKILiS er run UNITED STATES on the following Post Roads will he received at the General Pojl Office until the Isth day of October nrtit In MAINE l From Penotfcot by Prefpect Belfaft Duck trap Cam den and Thomafion to Warren en"
+    },
+    {
+      "date": "1909-11-03",
+      "title": "Image 3 of Windham County observer (Putnam, Conn.), November 3, 1909",
+      "url": "http://www.loc.gov/resource/sn92051419/1909-11-03/ed-1/?sp=3",
+      "place": "united states",
+      "description": "i i ns t IV i IV IV Christmas China 0ur nfnlprr6 na fr Holidays now open for your inspection This gives an opportunity for early shoppers to make their selection v I OUR LINE IS COMPLETE ChrtemelS r Caoe Sets Berfy Sets Salad Dishes Cake Plates Bon Bon Dishes Comb and Brush Trays"
+    },
+    {
+      "date": "1794-07-28",
+      "title": "Image 1 of Gazette of the United States and daily evening advertiser (Philadelphia [Pa.]), July 28, 1794",
+      "url": "http://www.loc.gov/resource/sn84026271/1794-07-28/ed-1/?sp=1",
+      "place": "philadelphia county",
+      "description": "DAILY EVENING ADVERTISER No 59 of Vol VI M A I L S of ae United States PROPOSALS Far carryirvg the mails of the United States co following podroadswill be receiv ed at the Genera PollOffice until the last dby of August next incluiivcly In the of Maine Mam postroad 1 From Portfmou"
+    },
+    {
+      "date": "1892-09-09",
+      "title": "Image 2 of The Hartford republican (Hartford, Ky.), September 9, 1892",
+      "url": "http://www.loc.gov/resource/sn86069313/1892-09-09/ed-1/?sp=2",
+      "place": "kentucky",
+      "description": "Hartford Republican f m POBLHItrJ EVKHY FKIUAV MORNING JO n BOUKIIN Blllor nnl Proprietor FRIDAY SEPTEMBER 0 1892 Wo are authorized to nnnouco E P NEAL Of Prcntis Ohio county ns a caudi date for Conimniiwpaltlifl Attorney of the Sixth Judicial District of Kentucky composed of tli"
+    },
+    {
+      "date": "1893-08-18",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), August 18, 1893",
+      "url": "http://www.loc.gov/resource/sn86069313/1893-08-18/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "gtnwwwwerjw srve Heres Luck Good Friends If times iiro tight and you arc blue comedown to Fair Bros Cos and they will help you through YOU CANT FIND IT EVERY DAY So wlifcn it is handed you dont fail to grab it And in the grabbing lie sure to Take Firm Hold of FAIR BROS CO They ar"
+    },
+    {
+      "date": "1893-09-01",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), September 1, 1893",
+      "url": "http://www.loc.gov/resource/sn86069313/1893-09-01/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "ntvv tPt v a ax A n k k t C Si B m K VT m i 1 ire t jt I V w tat Confidence Restored The feeling of timidity that has proved so disastrous to ventures is sure to be at an end whenever UNCERTAINTY IS OVERCOME And the public allows itself to feel assured that it can onco more trust"
+    },
+    {
+      "date": "1925-10-15",
+      "title": "Image 6 of The Seattle star (Seattle, Wash.), October 15, 1925",
+      "url": "http://www.loc.gov/resource/sn87093407/1925-10-15/ed-1/?sp=6",
+      "place": "united states",
+      "description": "6 130709 Seventh Ave Seattle Wash i Gliman 2l Ruthman Bpecial Repressniatives San Mrencisce effice 01 N tgomery St Chicage office 410 North Michigan Ave New York office 19 Wast d4thy Posten eoffice T 3 Tremeont Bt By mall out of city o per menth months i 60 monthe 3OO year 200 By"
+    },
+    {
+      "date": "1797-07-10",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), July 10, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-07-10/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "PiopofrJs jW tarrying MA IL of the United States on the fulloiving PoJI Roads will be received at the General PoJlOJfice in Philadelphia until the 31ft day of July next inclujive MAIME I Fromferirvers or Scoodit byMichlas Chin ll rs r V r and Columbia to Narraguagus once a week I"
+    },
+    {
+      "date": "1892-03-18",
+      "title": "Image 2 of The Hartford republican (Hartford, Ky.), March 18, 1892",
+      "url": "http://www.loc.gov/resource/sn86069313/1892-03-18/ed-1/?sp=2",
+      "place": "kentucky",
+      "description": "S Remrbiican J tezxr t FRIDAY MARCH 18 1802 1CBLtSIIKD KVKHY KMIDAV MOKXiNO iji 11 noii Wllon ami Iropi Ift r M UAH MFTT At the close of the lnet ficiil ycnr there ncrc 01320 in the United Slide or one for about every one thousand of population Nor fiiucc the iliiys when Boycts e"
+    },
+    {
+      "date": "1794-07-21",
+      "title": "Image 1 of Gazette of the United States and daily evening advertiser (Philadelphia [Pa.]), July 21, 1794",
+      "url": "http://www.loc.gov/resource/sn84026271/1794-07-21/ed-1/?sp=1",
+      "place": "philadelphia county",
+      "description": "DA I LYE V E N I N G A D VE R TISE R No 35 of Vol Vl MAILS of P the United States G proposals For carrying the malls of the United Slates ihe tallowing pOltroads wiU be toceiv cd ai the Ueiieral Potloe uniU the Jail djy of Augult next incluiively a J lii the Diftrift irf Mainn C "
+    },
+    {
+      "date": "1801-06-01",
+      "title": "Image 4 of The national intelligencer and Washington advertiser (Washington City [D.C.]), June 1, 1801",
+      "url": "http://www.loc.gov/resource/sn83045242/1801-06-01/ed-1/?sp=4",
+      "place": "united states",
+      "description": "ALT KRATION of the OLD BALLAD i Ye Gentlemen of England COMPOSKD ON THE PROSPECT OF A RUSSIAN WAR Ye Mariners of England That guard our native Seas Whofe flag has bravd a thoufand years and the breeze Your glorious ftattdard launch again To match another foe And fweep thro the de"
+    },
+    {
+      "date": "1797-07-13",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), July 13, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-07-13/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "Proposals wi For carrying MA IL Sos the United States on the following Tue Pojl Roads will be received Ji at the General PoflQjjice in J Philadelphia until the JI mrrt C r 7 r day uj July nesit inclujtvs l arri MAINE da y 1 Iroin Bikers or Scoodi by Machias Chan er y dltrs river "
+    },
+    {
+      "date": "1797-06-02",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), June 2, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-06-02/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "Proposals for carry ing M A IL S of the i United States on the following Pojl Roads w7 be received at the General PojlOjjicc in Philadelphia the 317 j 0 Jfwy mcx inclusive MAINE 1 From Brewers or Scoodic by Machiaj Chan dler rivet aniColumbia to Nartaguagus once a week teave Brew"
+    },
+    {
+      "date": "1797-06-10",
+      "title": "Image 4 of Gazette of the United States, & Philadelphia daily advertiser (Philadelphia [Pa.]), June 10, 1797",
+      "url": "http://www.loc.gov/resource/sn83025881/1797-06-10/ed-1/?sp=4",
+      "place": "philadelphia county",
+      "description": "Proposals for carrying MA I L So the United States on the following Pojl Roads will be received at the General PojlOffice in i Philadelphia until the 3 JI j day of July next incluive MAINE 1 From Brewers or ScooJie by Michias Chan ljler river and Columbia to Narraguagus once week"
+    },
+    {
+      "date": "1889-11-06",
+      "title": "Image 3 of The Hartford herald (Hartford, Ky.), November 6, 1889",
+      "url": "http://www.loc.gov/resource/sn84037890/1889-11-06/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "k A Does Wisdom Control You IF SO YOU WILL NOT FAIL TO VISIT JEFOGLECOS Mammoth Store m i It and Most Complete Line unnun niniin nnnnn itih ky vv iiiiiiv lYiiruiivv Ever Sliowii hi Hartford WE AllE LEADERS of LOW PHICES Ho ureal has been our rush in tliu lost thirty days that wo "
+    },
+    {
+      "date": "1894-11-16",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), November 16, 1894",
+      "url": "http://www.loc.gov/resource/sn86069313/1894-11-16/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "t ASSE V I fey aS96SSl HHHht 1111111 nnwrfwe fi Jr a 44 tr r t f I AS m f k j l Mm v t Vi t 1 Before the JTall You coud get along somehow without a Wrap but now that the season is advanced citer arments Are a necessity Fair Bros Co have placed on a sale a very desirable line in F"
+    },
+    {
+      "date": "1892-07-22",
+      "title": "Image 4 of The Hartford republican (Hartford, Ky.), July 22, 1892",
+      "url": "http://www.loc.gov/resource/sn86069313/1892-07-22/ed-1/?sp=4",
+      "place": "kentucky",
+      "description": "Hartford Republican FRIDAY JULY 22 1892 A California wondor Nun KrMioirn KxiiliumrJ The queerest country I ever saw said Simon Asking fur twentyeight years a soldier on the American frontier yesterday nt the Grand is thnt immediately about Dry Lake in county I was u Sergeant ther"
+    },
+    {
+      "date": "1847-07-01",
+      "title": "Image 4 of Vermont watchman and State journal (Montpelier, Vt.), July 1, 1847",
+      "url": "http://www.loc.gov/resource/sn84023200/1847-07-01/ed-1/?sp=4",
+      "place": "washington",
+      "description": "VERMONT WATCHMAN STATE JOURNAL JULY 1 1817 Agricultural To the Farmers and Wool Grow ers of NowYork Amjanv Mny 25 1847 CjENX During the year 1816 1 pub lished sovcral letters which I had the Jionor to address to J M Suninvoon Esq tlio then President of the N Y S Agricultural Soci"
+    },
+    {
+      "date": "1894-11-23",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), November 23, 1894",
+      "url": "http://www.loc.gov/resource/sn86069313/1894-11-23/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "T li i pi juuiLgifca w ammm r Before the ft all You could get along somehow with out a Wrap but now that the r season is advanced Q Garments Are a necessity Fair Bros r Co have placed on a sale a very ble line in Kail and Winter weights at cheaper prices than those which When tim"
+    },
+    {
+      "date": "1877-07-17",
+      "title": "Image 2 of The New Bloomfield, Pa. times (New Bloomfield, Pa.), July 17, 1877",
+      "url": "http://www.loc.gov/resource/sn90069164/1877-07-17/ed-1/?sp=2",
+      "place": "united states",
+      "description": "THE TIMES NEW BLOOM FIELD FA JULY 17 1877 A WOMANS HINT A JJEOOARtY clerk o mere nobody father tiled without n cent mother ditto Lola must be crazy I must put a stop to It thats certain Hm 1 Iit me see She la crazy to go abroad Suppose I send lier The ex citement of getting ready"
+    },
+    {
+      "date": "1894-04-27",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), April 27, 1894",
+      "url": "http://www.loc.gov/resource/sn86069313/1894-04-27/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "y V gsgrutott u i c Dont Indorse That was the advice given to Young Ihisiness Men by a hardheaded old financier That is all well enough as applied to commercial paper but we say You Indorse The good and reject the bad this world of ours would be a sorry place Take for example 300"
+    },
+    {
+      "date": "1894-01-26",
+      "title": "Image 3 of The Hartford republican (Hartford, Ky.), January 26, 1894",
+      "url": "http://www.loc.gov/resource/sn86069313/1894-01-26/ed-1/?sp=3",
+      "place": "kentucky",
+      "description": "0 l i iS f A GREAT IN ALL LINES OF WINTER GOODS EAXE3 BIROS cSs We have this day placed prices on our entire line of winter goods at cost in order that we may close them out as we need the room and especially the cash for spring goods Read our prices the cheaplines known BOOTS HE"
+    },
+    {
+      "date": "1801-05-20",
+      "title": "Image 3 of The national intelligencer and Washington advertiser (Washington City [D.C.]), May 20, 1801",
+      "url": "http://www.loc.gov/resource/sn83045242/1801-05-20/ed-1/?sp=3",
+      "place": "united states",
+      "description": "cos the peifunts srd otheis meffjftuall of fered th ir labor for their food We do not mean to advocate the entire repeal ofour Poor Ltiws but the adoption of the qorredled fyttem in Ireland would bi molt fortunate for the familhing many in thfit country The propofed relief of the"
+    },
+    {
+      "date": "1801-06-12",
+      "title": "Image 3 of The national intelligencer and Washington advertiser (Washington City [D.C.]), June 12, 1801",
+      "url": "http://www.loc.gov/resource/sn83045242/1801-06-12/ed-1/?sp=3",
+      "place": "united states",
+      "description": "pif freqntly ami it is beiived that the corrdpoivteicc concerns lorie proportions rial to Portugal Doii or Juci his not only introduced the Yicine fmallpox into the Citalpine hut he has the merit if having found 111 the leaves of the Country the fame virus that is communicated by"
+    }
+  ]
+}
